@@ -1,14 +1,25 @@
 
 <!-- ================= HEADER ================= -->
 
-<div align="center">
+<table width="100%" border="0" cellpadding="0" cellspacing="0">
+  <tr>
+    <td align="center" bgcolor="#756482" cellpadding="30">
+      <br><br>
+      <h1>
+        <font color="#FFFFFF" size="7">Maharob Hossain</font>
+      </h1>
+      <h3>
+        <font color="#FFFFFF">Full Stack Developer &amp; Shopify Expert</font>
+      </h3>
+      <br>
+    </td>
+  </tr>
+  <tr>
+    <td bgcolor="#B4A8BD" height="10"></td>
+  </tr>
+</table>
 
-<img
-  width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:665A73,50:806D94,100:A99BB8&height=180&section=header&text=Maharob%20Hossain&fontSize=42&fontColor=FFFFFF&fontAlign=50&fontAlignY=35&desc=Full%20Stack%20Developer%20%26%20Shopify%20Expert&descSize=19&descColor=FFFFFF&descAlign=50&descAlignY=60"
-/>
-
-</div>
+<br>
 
 <!-- ================= PROFILE COUNTERS ================= -->
 
