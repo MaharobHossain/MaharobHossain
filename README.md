@@ -3,13 +3,13 @@
 
 <div align="center">
 
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:665A73,50:806D94,100:A99BB8&height=180&section=header&text=Maharob%20Hossain&fontSize=46&fontColor=FFFFFF&fontAlignY=40&desc=Full%20Stack%20Developer%20%26%20Shopify%20Expert&descSize=20&descColor=FFFFFF&descAlignY=65"
-  width="100%"
-  alt="Maharob Hossain - Full Stack Developer"
-/>
+<h1 align="center">Maharob Hossain</h1>
+
+<h3 align="center">Full Stack Developer &amp; Shopify Expert</h3>
 
 </div>
+
+---
 
 <!-- ================= PROFILE COUNTERS ================= -->
 
@@ -165,7 +165,4 @@ I work across both frontend and backend development, focusing on clean code, res
 
 <!-- ================= FOOTER ================= -->
 
-<img
-  width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0F172A&height=100&section=footer"
-/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0F172A&height=100&section=footer" />
