@@ -1,22 +1,9 @@
+
 <!-- ================= HEADER ================= -->
-
-<div align="center" style="background-color:#0F172A; padding:55px 20px 35px; border-radius:12px;">
-
-<h1 style="color:#FFFFFF; font-size:48px; font-weight:800; margin-bottom:12px;">
-Maharob Hossain
-</h1>
-
-<h3 style="color:#93C5FD; font-size:21px; font-weight:500;">
-Full Stack Developer &amp; Shopify Expert
-</h3>
-
-</div>
-
-<!-- ================= HEADER WAVE DIVIDER ================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0F172A&height=90&section=header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:665A73,50:806D94,100:A99BB8&height=180&section=header&text=Maharob%20Hossain&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%26%20Shopify%20Expert&descSize=19&descColor=FFFFFF&descAlignY=60" />
 
 </div>
 
@@ -46,7 +33,7 @@ I work across both frontend and backend development, focusing on clean code, res
 - 🗄️ Working with PostgreSQL, MongoDB, and modern ORM tools.
 - 🌱 Continuously learning and improving my software development skills.
 - 🎯 Interested in full-stack development, eCommerce solutions, and scalable applications.
-- 📫 Email: **devmaharob@gmail.com**
+- 📫 Email: [**devmaharob@gmail.com**](mailto:devmaharob@gmail.com)
 
 ---
 
@@ -103,16 +90,16 @@ I work across both frontend and backend development, focusing on clean code, res
 
 ## 💡 What I Do
 
-| Area | Technologies |
-|---|---|
-| Frontend Development | React, Next.js, TypeScript, Tailwind CSS |
-| Backend Development | Node.js, Express.js, NestJS, Django |
-| API Development | REST API |
-| Database | PostgreSQL, MongoDB |
-| ORM | Django ORM, Drizzle ORM |
-| Shopify Development | Liquid, Theme Development, Custom Sections |
-| Shopify App Development | Polaris, Remix |
-| Tools & Platforms | Git, GitHub, Docker, Postman, Vercel, Linux |
+| Area                    | Technologies                                |
+| ----------------------- | ------------------------------------------- |
+| Frontend Development    | React, Next.js, TypeScript, Tailwind CSS    |
+| Backend Development     | Node.js, Express.js, NestJS, Django         |
+| API Development         | REST API                                    |
+| Database                | PostgreSQL, MongoDB                         |
+| ORM                     | Django ORM, Drizzle ORM                     |
+| Shopify Development     | Liquid, Theme Development, Custom Sections  |
+| Shopify App Development | Polaris, Remix                              |
+| Tools & Platforms       | Git, GitHub, Docker, Postman, Vercel, Linux |
 
 ---
 
