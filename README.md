@@ -1,12 +1,26 @@
-<!-- ================= HEADER BANNER ================= -->
+<!-- ================= HEADER ================= -->
 
-<div align="center">
+<div align="center" style="background-color:#0F172A; padding:55px 20px 35px; border-radius:12px;">
 
-<img width="100%" height="220" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0F172A&height=220&section=header&text=Maharob%20Hossain&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%26%20Shopify%20Expert&descSize=20&descColor=E2E8F0&descAlignY=60&animation=fadeIn" />
+<h1 style="color:#FFFFFF; font-size:48px; font-weight:800; margin-bottom:12px;">
+Maharob Hossain
+</h1>
+
+<h3 style="color:#93C5FD; font-size:21px; font-weight:500;">
+Full Stack Developer &amp; Shopify Expert
+</h3>
 
 </div>
 
-<!-- ================= INTRODUCTION ================= -->
+<!-- ================= HEADER WAVE DIVIDER ================= -->
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0F172A&height=90&section=header" />
+
+</div>
+
+<!-- ================= PROFILE COUNTERS ================= -->
 
 <div align="center">
 
@@ -32,7 +46,7 @@ I work across both frontend and backend development, focusing on clean code, res
 - 🗄️ Working with PostgreSQL, MongoDB, and modern ORM tools.
 - 🌱 Continuously learning and improving my software development skills.
 - 🎯 Interested in full-stack development, eCommerce solutions, and scalable applications.
-- 📫 Email: **maharobhossain8880@gmail.com**
+- 📫 Email: **devmaharob@gmail.com**
 
 ---
 
@@ -102,13 +116,11 @@ I work across both frontend and backend development, focusing on clean code, res
 
 ---
 
-<!-- ================= GITHUB STATISTICS ================= -->
-
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<table border="0">
+<table>
 <tr>
 <td width="33%" align="center" valign="middle">
 
@@ -144,7 +156,7 @@ I work across both frontend and backend development, focusing on clean code, res
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
-<a href="mailto:maharobhossain8880@gmail.com">
+<a href="mailto:devmaharob@gmail.com">
   <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
@@ -160,6 +172,6 @@ I work across both frontend and backend development, focusing on clean code, res
 
 </div>
 
-<!-- ================= FOOTER WAVE ================= -->
+<!-- ================= FOOTER ================= -->
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0F172A&height=100&section=footer" />
