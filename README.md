@@ -3,7 +3,10 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:665A73,50:806D94,100:A99BB8&height=180&section=header&text=Maharob%20Hossain&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%26%20Shopify%20Expert&descSize=19&descColor=FFFFFF&descAlignY=60" />
+<img
+  width="100%"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:665A73,50:806D94,100:A99BB8&height=180&section=header&text=Maharob%20Hossain&fontSize=42&fontColor=FFFFFF&fontAlign=50&fontAlignY=35&desc=Full%20Stack%20Developer%20%26%20Shopify%20Expert&descSize=19&descColor=FFFFFF&descAlign=50&descAlignY=60"
+/>
 
 </div>
 
