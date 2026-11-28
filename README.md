@@ -1,53 +1,40 @@
-
 <!-- ================= HEADER BANNER ================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=230&section=header&text=Maharob%20Hossain&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%26%20Shopify%20Expert&descSize=19&descAlignY=60&animation=fadeIn" />
+<img width="100%" height="220" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0F172A&height=220&section=header&text=Maharob%20Hossain&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%26%20Shopify%20Expert&descSize=20&descColor=E2E8F0&descAlignY=60&animation=fadeIn" />
 
 </div>
 
 <!-- ================= INTRODUCTION ================= -->
 
-<h2 align="center">👋 Hello, I'm Maharob Hossain</h2>
+<div align="center">
 
-<h3 align="center">
-Full Stack Developer | Shopify Developer | Web Application Developer
-</h3>
+<img src="https://komarev.com/ghpvc/?username=MaharobHossain&label=Profile%20Views&color=2563EB&style=for-the-badge" alt="Profile Views" />
 
-<p align="center">
-Building modern, scalable, and user-friendly web applications
-with a passion for clean code and continuous learning.
-</p>
+<img src="https://img.shields.io/github/followers/MaharobHossain?label=Followers&style=for-the-badge&color=1E3A8A" alt="GitHub Followers" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MaharobHossain&label=Profile%20Views&color=2563EB&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/MaharobHossain?label=Followers&style=flat-square&color=2563EB" alt="GitHub Followers" />
-</p>
+</div>
 
 ---
-
-<!-- ================= ABOUT ME ================= -->
 
 ## 👨‍💻 About Me
 
-I'm a passionate Full Stack Developer and Shopify Developer from Bangladesh, focused on building modern websites, scalable web applications, and customized eCommerce experiences.
+I'm a Full Stack Developer and Shopify Expert from Bangladesh, passionate about building modern websites, scalable applications, and customized eCommerce solutions.
 
-I work across both frontend and backend development, transforming ideas into functional and user-friendly digital products.
+I work across both frontend and backend development, focusing on clean code, responsive design, and practical solutions.
 
 - 💼 Currently working at **Softvence Agency**.
-- 🚀 Working with both **Frontend and Backend Development** in real-world projects.
-- 💻 Experienced in building responsive websites and dynamic web applications.
-- 🛍️ Experienced in Shopify theme development, Liquid customization, and custom Shopify sections.
-- ⚙️ Working with **React, Next.js, Node.js, NestJS, Django, and REST APIs**.
+- 🚀 Working on both frontend and backend development in real-world projects.
+- 💻 Experienced in developing responsive websites and dynamic web applications.
+- 🛍️ Experienced in Shopify theme development, Liquid customization, and custom sections.
+- ⚙️ Working with React, Next.js, Node.js, NestJS, and Django.
 - 🗄️ Working with PostgreSQL, MongoDB, and modern ORM tools.
-- 🌱 Continuously improving my full-stack development and software engineering skills.
-- 🎯 Interested in scalable applications, clean architecture, and modern web technologies.
-- 📫 Reach me at: **maharobhossain8880@gmail.com**
+- 🌱 Continuously learning and improving my software development skills.
+- 🎯 Interested in full-stack development, eCommerce solutions, and scalable applications.
+- 📫 Email: **maharobhossain8880@gmail.com**
 
 ---
-
-<!-- ================= TECH STACK ================= -->
 
 ## 🛠️ Technologies & Tools
 
@@ -75,13 +62,13 @@ I work across both frontend and backend development, transforming ideas into fun
   <img src="https://skillicons.dev/icons?i=postgres,mongodb" />
 </p>
 
-**ORM:** Django ORM, Drizzle ORM
+**ORM Technologies:** Django ORM, Drizzle ORM
 
 ### 🛍️ Shopify Development
 
 <p align="left">
   <img src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" />
-  <img src="https://img.shields.io/badge/Liquid-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" />
+  <img src="https://img.shields.io/badge/Liquid-96BF48?style=for-the-badge&logo=shopify&logoColor=white" />
   <img src="https://img.shields.io/badge/Polaris-008060?style=for-the-badge&logo=shopify&logoColor=white" />
   <img src="https://img.shields.io/badge/Remix-000000?style=for-the-badge&logo=remix&logoColor=white" />
 </p>
@@ -100,46 +87,18 @@ I work across both frontend and backend development, transforming ideas into fun
 
 ---
 
-<!-- ================= WHAT I DO ================= -->
+## 💡 What I Do
 
-## 🚀 What I Do
-
-| Area | Expertise |
+| Area | Technologies |
 |---|---|
 | Frontend Development | React, Next.js, TypeScript, Tailwind CSS |
-| Backend Development | Node.js, Express.js, NestJS, Django, REST APIs |
-| Database Management | PostgreSQL, MongoDB |
+| Backend Development | Node.js, Express.js, NestJS, Django |
+| API Development | REST API |
+| Database | PostgreSQL, MongoDB |
 | ORM | Django ORM, Drizzle ORM |
 | Shopify Development | Liquid, Theme Development, Custom Sections |
-| Shopify Apps | Polaris, Remix, Custom App Development |
-| Development Tools | Git, GitHub, Docker, Postman, Vercel |
-
----
-
-<!-- ================= FEATURED PROJECTS ================= -->
-
-## 🌟 Featured Projects
-
-### 1. Capture Studio
-A screen recording application designed for capturing screen activities with a modern user experience.
-
-**Tech Stack:** React, TypeScript, Web Technologies
-
-🔗 [GitHub Repository](https://github.com/MaharobHossain/capture-studio)
-
-### 2. Sales Booster Shopify App
-A custom Shopify application focused on enhancing store functionality and improving the shopping experience.
-
-**Tech Stack:** Shopify, Remix, Polaris
-
-🔗 [GitHub Repository](https://github.com/MaharobHossain/sales-booster-shopify-app)
-
-### 3. ShopEasy - E-commerce Application
-A React-based eCommerce project featuring product listings, reusable components, and shopping cart functionality.
-
-**Tech Stack:** React, JavaScript, CSS
-
-🔗 [GitHub Profile](https://github.com/MaharobHossain)
+| Shopify App Development | Polaris, Remix |
+| Tools & Platforms | Git, GitHub, Docker, Postman, Vercel, Linux |
 
 ---
 
@@ -149,25 +108,33 @@ A React-based eCommerce project featuring product listings, reusable components,
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MaharobHossain&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+<table border="0">
+<tr>
+<td width="33%" align="center" valign="middle">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaharobHossain&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=MaharobHossain&show_icons=true&hide_border=true&bg_color=0D1B2A&title_color=60A5FA&text_color=E2E8F0&icon_color=38BDF8&rank_icon=github&include_all_commits=true" width="100%" alt="GitHub Stats" />
 
-</div>
+</td>
+<td width="33%" align="center" valign="middle">
 
-<div align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaharobHossain&layout=compact&hide_border=true&bg_color=0D1B2A&title_color=60A5FA&text_color=E2E8F0&langs_count=6" width="100%" alt="Top Languages" />
 
-<img width="70%" src="https://streak-stats.demolab.com?user=MaharobHossain&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</td>
+<td width="33%" align="center" valign="middle">
+
+<img src="https://streak-stats.demolab.com?user=MaharobHossain&hide_border=true&background=0D1B2A&ring=60A5FA&fire=F59E0B&currStreakLabel=60A5FA&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" width="100%" alt="GitHub Streak" />
+
+</td>
+</tr>
+</table>
 
 </div>
 
 ---
 
-<!-- ================= CONNECT ================= -->
-
 ## 🤝 Connect With Me
 
-<p align="center">
+<div align="center">
 
 <a href="https://github.com/MaharobHossain">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -181,18 +148,18 @@ A React-based eCommerce project featuring product listings, reusable components,
   <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
-</p>
+</div>
 
 ---
 
-<!-- ================= FOOTER ================= -->
-
 <div align="center">
 
-### 💡 "Code. Build. Learn. Repeat."
+### 💡 Code. Build. Learn. Repeat.
 
 **Thanks for visiting my GitHub profile!**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:1E3A8A,100:0F172A&height=110&section=footer" />
-
 </div>
+
+<!-- ================= FOOTER WAVE ================= -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0F172A&height=100&section=footer" />
