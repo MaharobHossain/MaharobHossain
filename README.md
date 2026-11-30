@@ -1,14 +1,14 @@
 <!-- ================= HEADER BANNER ================= -->
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:1D4ED8,100:0891B2&height=220&section=header&text=Maharob%20Hossain&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%26%20Shopify%20Expert&descSize=20&descAlignY=58&animation=fadeIn" alt="Maharob Hossain - Full Stack Developer & Shopify Expert" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:0891B2&height=210&section=header&text=Maharob%20Hossain&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Shopify%20Expert&descSize=20&descAlignY=58" alt="Maharob Hossain - Full Stack Developer & Shopify Expert" />
 </div>
 
 <!-- ================= DYNAMIC SUB-HEADER ================= -->
 
 <div align="center">
   <a href="https://github.com/MaharobHossain">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&lines=Building+Scalable+Full-Stack+Web+Apps;Crafting+Custom+Shopify+Themes+%26+Apps;React+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+NestJS+%E2%80%A2+Django" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=520&lines=Building+Scalable+Full-Stack+Web+Apps;Crafting+Custom+Shopify+Themes+%26+Apps;React+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+NestJS+%E2%80%A2+Django" alt="Typing SVG" />
   </a>
 </div>
 
@@ -46,48 +46,46 @@ I'm a **Full Stack Developer** and **Shopify Expert** from **Bangladesh**, passi
 
 ## 🛠️ Technologies & Tools
 
-<div align="center">
-
 ### 💻 Programming Languages
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,html,css" alt="Programming Languages" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,ts,python,html,css" height="36" alt="Programming Languages" />
 </p>
 
 ### 🎨 Frontend Development
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,vite" alt="Frontend Technologies" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,vite" height="36" alt="Frontend Technologies" />
 </p>
 
 ### ⚙️ Backend Development
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,django" alt="Backend Technologies" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,django" height="36" alt="Backend Technologies" />
 </p>
 
 ### 🗄️ Database & ORM
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb" alt="Databases" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb" height="36" alt="Databases" />
 </p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Django%20ORM-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django ORM" />
-  <img src="https://img.shields.io/badge/Drizzle%20ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black" alt="Drizzle ORM" />
-</p>
-
-### 🛍️ Shopify Ecosystem
-<p align="center">
-  <img src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify" />
-  <img src="https://img.shields.io/badge/Liquid-96BF48?style=for-the-badge&logo=shopify&logoColor=white" alt="Liquid" />
-  <img src="https://img.shields.io/badge/Polaris-008060?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify Polaris" />
-  <img src="https://img.shields.io/badge/Remix-121212?style=for-the-badge&logo=remix&logoColor=white" alt="Remix" />
+<p align="left">
+  <img src="https://img.shields.io/badge/Django%20ORM-092E20?style=for-the-badge&logo=django&logoColor=white" height="25" alt="Django ORM" />
+  <img src="https://img.shields.io/badge/Drizzle%20ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black" height="25" alt="Drizzle ORM" />
 </p>
 
-`Shopify Theme Development` • `Custom Liquid Sections` • `Store Customization` • `Shopify App Development` • `Polaris & Remix`
+### 🛍️ Shopify Development
+<p align="left">
+  <img src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" height="25" alt="Shopify" />
+  <img src="https://img.shields.io/badge/Liquid-96BF48?style=for-the-badge&logo=shopify&logoColor=white" height="25" alt="Liquid" />
+  <img src="https://img.shields.io/badge/Polaris-008060?style=for-the-badge&logo=shopify&logoColor=white" height="25" alt="Shopify Polaris" />
+  <img src="https://img.shields.io/badge/Remix-121212?style=for-the-badge&logo=remix&logoColor=white" height="25" alt="Remix" />
+</p>
+
+- Shopify Theme Development & Custom Liquid Sections
+- Shopify Store Customization
+- Shopify App Development (Polaris & Remix)
 
 ### 🔧 Tools & Platforms
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vercel,vscode,linux" alt="Tools and Platforms" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vercel,vscode,linux" height="36" alt="Tools and Platforms" />
 </p>
-
-</div>
 
 ---
 
@@ -107,7 +105,7 @@ I'm a **Full Stack Developer** and **Shopify Expert** from **Bangladesh**, passi
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=MaharobHossain&show_icons=true&hide_border=true&border_radius=10&bg_color=0D1B2A&title_color=38BDF8&text_color=E2E8F0&icon_color=60A5FA&rank_icon=github&include_all_commits=true" alt="GitHub Stats" />
+  <img height="168" src="https://github-readme-stats.vercel.app/api?username=MaharobHossain&show_icons=true&hide_border=true&border_radius=10&bg_color=0D1B2A&title_color=38BDF8&text_color=E2E8F0&icon_color=60A5FA&rank_icon=github" alt="GitHub Stats" />
   <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaharobHossain&layout=compact&hide_border=true&border_radius=10&bg_color=0D1B2A&title_color=38BDF8&text_color=E2E8F0&langs_count=6" alt="Top Languages" />
 </div>
 
