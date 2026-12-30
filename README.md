@@ -16,7 +16,6 @@
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=MaharobHossain&label=Profile%20Views&color=1D4ED8&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/MaharobHossain?label=Followers&style=for-the-badge&color=0F766E" alt="GitHub Followers" />
   <a href="mailto:devmaharob@gmail.com">
     <img src="https://img.shields.io/badge/Hire%20Me-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire Me" />
   </a>
@@ -37,7 +36,8 @@ I'm a **Full Stack Developer** and **Shopify Expert** from **Bangladesh**, passi
 - 💻 Experienced in developing responsive websites and dynamic web applications
 - 🛍️ Specialized in **Shopify Theme Development**, **Liquid Customization**, and **Custom Sections**
 - ⚙️ Core Stack: **React**, **Next.js**, **Node.js**, **NestJS**, and **Django**
-- 🗄️ Databases & ORMs: **PostgreSQL**, **MongoDB**, **Django ORM**, and **Drizzle ORM**
+- 🗄️ Databases & ORMs: **PostgreSQL**, **Neon (Serverless PostgreSQL)**, **MongoDB**, **Django ORM**, and **Drizzle ORM**
+- ☁️ Cloud, Hosting & Media: **Vercel**, **Render**, and **Cloudinary**
 - 🌱 Continuously learning and sharpening software engineering skills
 - 🎯 Focused on full-stack engineering, eCommerce solutions, and scalable systems
 - 📫 Reach me at: [**devmaharob@gmail.com**](mailto:devmaharob@gmail.com)
@@ -66,6 +66,7 @@ I'm a **Full Stack Developer** and **Shopify Expert** from **Bangladesh**, passi
   <img src="https://skillicons.dev/icons?i=postgres,mongodb" height="36" alt="Databases" />
 </p>
 <p align="left">
+  <img src="https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=postgresql&logoColor=001E17" height="25" alt="Neon Serverless PostgreSQL" />
   <img src="https://img.shields.io/badge/Django%20ORM-092E20?style=for-the-badge&logo=django&logoColor=white" height="25" alt="Django ORM" />
   <img src="https://img.shields.io/badge/Drizzle%20ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black" height="25" alt="Drizzle ORM" />
 </p>
@@ -86,6 +87,11 @@ I'm a **Full Stack Developer** and **Shopify Expert** from **Bangladesh**, passi
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vercel,vscode,linux" height="36" alt="Tools and Platforms" />
 </p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=000000" height="25" alt="Render" />
+  <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" height="25" alt="Cloudinary" />
+  <img src="https://img.shields.io/badge/Antigravity%20IDE-0F172A?style=for-the-badge&logo=google&logoColor=38BDF8" height="25" alt="Antigravity IDE" />
+</p>
 
 ---
 
@@ -94,25 +100,32 @@ I'm a **Full Stack Developer** and **Shopify Expert** from **Bangladesh**, passi
 | Area | Technologies & Focus |
 | :--- | :--- |
 | 🎨 **Frontend Development** | React, Next.js, TypeScript, Tailwind CSS, Bootstrap, Vite |
-| ⚙️ **Backend Development** | Node.js, Express.js, NestJS, Django, REST APIs |
-| 🗄️ **Database & ORM** | PostgreSQL, MongoDB, Django ORM, Drizzle ORM |
+| ⚙️ **Backend Development** | Node.js, Express.js, NestJS, Django, REST APIs, Cloudinary (Media CDN & Storage) |
+| 🗄️ **Database & ORM** | PostgreSQL, Neon (Serverless PostgreSQL), MongoDB, Django ORM, Drizzle ORM |
 | 🛍️ **Shopify Theme & Store** | Liquid, Theme Development, Custom Sections, Store Customization |
 | 🧩 **Shopify App Development** | Shopify Polaris, Remix |
-| 🔧 **Tools & DevOps** | Git, GitHub, Docker, Postman, Vercel, VS Code, Linux |
+| 🚀 **Deployment & Hosting** | Vercel, Render (Backend/API Hosting), Cloudinary |
+| 🔧 **Tools & DevOps** | Git, GitHub, Docker, Postman, VS Code, Antigravity IDE, Linux |
 
 ---
 
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=MaharobHossain&show_icons=true&hide_border=true&border_radius=10&bg_color=0D1B2A&title_color=38BDF8&text_color=E2E8F0&icon_color=60A5FA&rank_icon=github" alt="GitHub Stats" />
-  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaharobHossain&layout=compact&hide_border=true&border_radius=10&bg_color=0D1B2A&title_color=38BDF8&text_color=E2E8F0&langs_count=6" alt="Top Languages" />
+  <a href="https://github.com/MaharobHossain">
+    <img height="168" src="https://github-stats-extended.vercel.app/api?username=MaharobHossain&show_icons=true&hide_border=true&border_radius=10&bg_color=0D1B2A&title_color=38BDF8&text_color=E2E8F0&icon_color=60A5FA&rank_icon=github" alt="GitHub Stats" />
+  </a>
+  <a href="https://github.com/MaharobHossain">
+    <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaharobHossain&layout=compact&hide_border=true&border_radius=10&bg_color=0D1B2A&title_color=38BDF8&text_color=E2E8F0&langs_count=6" alt="Top Languages" />
+  </a>
 </div>
 
 <br />
 
 <div align="center">
-  <img height="168" src="https://streak-stats.demolab.com?user=MaharobHossain&hide_border=true&border_radius=10&background=0D1B2A&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub Streak" />
+  <a href="https://github.com/MaharobHossain">
+    <img height="168" src="https://streak-stats.demolab.com?user=MaharobHossain&hide_border=true&border_radius=10&background=0D1B2A&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub Streak" />
+  </a>
 </div>
 
 ---
